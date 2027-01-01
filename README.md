@@ -1,5 +1,7 @@
 # 전국BASARA HD 컬렉션 — PS3 한글 패치 v1.1
 
+> ☕ **[제작 후원하기](https://kanx030.github.io/kr-patches/#support)** — 후원은 다음 패치를 더 빨리, 더 잘 만드는 데 쓰입니다. · [다른 한글패치 보기](https://kanx030.github.io/kr-patches/)
+
 <p align="center"><img src="images/title.jpg" width="560" alt="한글 타이틀 화면"></p>
 
 2012년 캡콤이 낸 **戦国BASARA HD Collection**(PS3 일본판, BLJM-60488)을 우리말로 옮긴 비공식 팬 패치입니다. **전국 바사라**, **전국 바사라 2**, **전국 바사라 2 영웅외전** 세 편이 모두 들어 있습니다.
